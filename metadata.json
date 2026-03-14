@@ -1,0 +1,5 @@
+{
+  "name": "Schützen-Disziplin-Finder",
+  "description": "Ein interaktiver Vergleich der Schießsport-Disziplinen von DSB, BDMP und BDS basierend auf Waffenmodell und Kaliber.",
+  "requestFramePermissions": []
+}
